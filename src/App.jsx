@@ -7,7 +7,7 @@ import Dashboard from "./components/dashBoard";
 import Renewals from "./components/renewals";
 import Attendance from "./components/Attendance";
 import PlansFees from "./components/plansFees";
-import Login from "./components/login";
+import Login from "./components/Login";
 import { getToken, setToken } from "./services/api";
 
 export default function App() {
