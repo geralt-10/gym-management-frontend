@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-app: #07050f;
+  --color-bg-surface: #0f0a1d;
+  --color-bg-card: #120d21;
+  --color-bg-elevated: #1b1230;
+  --color-border-neon: #2e1f4d;
+  --color-accent-purple: #a855f7;
+  --color-accent-pink: #ec4899;
+  --color-accent-cyan: #22d3ee;
+  --color-status-paid: #34d399;
+  --color-status-due: #fb7185;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #07050f;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(168, 85, 247, 0.14), transparent 38%),
+    radial-gradient(circle at 85% 20%, rgba(236, 72, 153, 0.10), transparent 35%),
+    radial-gradient(circle at 50% 90%, rgba(34, 211, 238, 0.06), transparent 40%);
+  background-attachment: fixed;
+  color: #f5f3ff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Neon Cyberpunk Card */
+.cyber-card {
+  background: linear-gradient(145deg, rgba(18, 13, 33, 0.92), rgba(11, 8, 22, 0.95));
+  border: 1px solid rgba(168, 85, 247, 0.28);
+  box-shadow: 0 0 22px rgba(168, 85, 247, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.cyber-card:hover {
+  border-color: rgba(236, 72, 153, 0.45);
+  box-shadow: 0 0 26px rgba(168, 85, 247, 0.18), 0 0 10px rgba(236, 72, 153, 0.12);
+}
+
+/* Active Neon Glow */
+.cyber-btn-primary {
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: #ffffff;
+  box-shadow: 0 0 18px rgba(236, 72, 153, 0.35);
+}
+
+.cyber-btn-primary:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 24px rgba(236, 72, 153, 0.5);
+}
+
+.cyber-glow-purple {
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.3);
+}
+
+/* Custom Thin Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07050f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e1f4d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
+}
